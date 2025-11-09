@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura AI - Your Personal Task Assistant</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- 1. Basic Setup --- */
+        body {
+            font-family: 'Poppins', sans-serif; /* Use the imported font */
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa; /* Light grey background */
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* --- 2. Reusable "Container" --- */
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 0 auto; /* Center the content */
+            padding: 20px 0;
+        }
+
+        /* --- 3. Header & Navigation --- */
+        header {
+            background-color: #ffffff;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between; /* Puts logo on left, links on right */
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #007bff; /* Blue for the logo */
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #555;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #007bff;
+        }
+
+        /* --- 4. Main "Hero" Ad Section --- */
+        #hero {
+            background: linear-gradient(135deg, #007bff, #0056b3); /* Blue gradient */
+            color: #ffffff;
+            text-align: center;
+            padding: 6rem 1rem;
+        }
+
+        #hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        #hero p {
+            font-size: 1.25rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        /* --- 5. Reusable Button Style --- */
+        .cta-button {
+            background-color: #ffc107; /* Bright yellow call-to-action */
+            color: #333;
+            padding: 12px 24px;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 5px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px); /* Lifts the button */
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        /* --- 6. Features Section --- */
+        #features {
+            padding: 4rem 1rem;
+            text-align: center;
+        }
+
+        #features h2 {
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .features-grid {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap; /* Lets cards wrap on small screens */
+        }
+
+        .feature-card {
+            background-color: #ffffff;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            flex-basis: 300px; /* Each card aims for 300px width */
+            text-align: left;
+        }
+
+        .feature-card .icon {
+            font-size: 2.5rem; /* Emoji size */
+            margin-bottom: 1rem;
+        }
+
+        .feature-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* --- 7. Call-to-Action (CTA) Section --- */
+        #cta {
+            background-color: #e9ecef; /* Light grey section */
+            text-align: center;
+            padding: 4rem 1rem;
+        }
+
+        #cta h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        /* --- 8. Footer --- */
+        footer {
+            background-color: #343a40; /* Dark footer */
+            color: #aaa;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+        
+        /* --- 9. Mobile Responsive --- */
+        @media (max-width: 768px) {
+            #hero h1 {
+                font-size: 2.5rem; /* Smaller text on small screens */
+            }
+            nav {
+                flex-direction: column; /* Stack logo and links */
+                gap: 10px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">Aura AI</a>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#">Pricing</a>
+                <a href="#cta" class="cta-button">Sign Up</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h1>Meet Aura AI</h1>
+            <p>The smart assistant that organizes your work, manages your tasks, and gives you back your time.</p>
+            <a href="#cta" class="cta-button">Get Started for Free</a>
+        </section>
+
+        <section id="features">
+            <div class="container">
+                <h2>Why You'll Love Aura AI</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="icon">🧠</div>
+                        <h3>Smart Scheduling</h3>
+                        <p>Aura analyzes your to-do list and automatically organizes your calendar for peak productivity.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon">📧</div>
+                        <h3>Email Tamer</h3>
+                        <p>Never get lost in your inbox again. Aura sorts, summarizes, and drafts replies for you.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon">⚡️</div>
+                        <h3>Instant Insights</h3>
+                        <p>Ask plain-English questions about your documents and data. Get immediate, accurate answers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cta">
+            <div class="container">
+                <h2>Ready to Supercharge Your Productivity?</h2>
+                <p style="margin-bottom: 2rem; color: #555;">Start your 14-day free trial. No credit card required.</p>
+                <a href="#" class="cta-button">Try Aura AI Now</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Aura AI Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
